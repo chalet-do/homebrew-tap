@@ -1,19 +1,19 @@
 {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.3/chalet_0.4.3_windows_amd64.zip",
+            "url": "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_windows_amd64.zip",
             "bin": [
                 "chalet.exe"
             ],
-            "hash": "45c1daff0e62b23d828fbf6807c30d22a62f45624f0991b38f3d6accfd315c6e"
+            "hash": "acc3617a456dc600f09c4ba07f1efa94a1a5044fe120d7e778bfdf814fa7b142"
         },
         "arm64": {
-            "url": "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.3/chalet_0.4.3_windows_arm64.zip",
+            "url": "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_windows_arm64.zip",
             "bin": [
                 "chalet.exe"
             ],
-            "hash": "f6008347d90854b483789f893727526cfdf1f7a846b4a3d5f7a5052b024a5bd3"
+            "hash": "459e10da16a06e56d4dbaa288f9bd62e95bbf63b80838e2c9e691c4fe19e67da"
         }
     },
     "homepage": "https://github.com/chalet-do/chalet-cli",
