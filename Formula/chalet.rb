@@ -5,20 +5,20 @@
 class Chalet < Formula
   desc "Connect Claude to your Chalet"
   homepage "https://github.com/chalet-do/chalet-cli"
-  version "0.4.4"
+  version "0.4.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_darwin_amd64.tar.gz"
-      sha256 "c2269ef19cf505e052900bba43b3dd8525c512fe9be6dfcc6d57da4bc3b5176a"
+      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.5/chalet_0.4.5_darwin_amd64.tar.gz"
+      sha256 "3bf49ec8177d60bd2e1ea3a1e42c07bd6089f371f5f3f4a9379921a843d678e6"
 
       define_method(:install) do
         bin.install "chalet"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_darwin_arm64.tar.gz"
-      sha256 "9482b555ea13da92da91e884b0fa88947fee6968e042713b88c0c0bcbc4b067d"
+      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.5/chalet_0.4.5_darwin_arm64.tar.gz"
+      sha256 "21ed9f50ca84cd6a2322c3424e421110eac8fde0d69e4ff6fdd967fc70deaafa"
 
       define_method(:install) do
         bin.install "chalet"
@@ -28,15 +28,15 @@ class Chalet < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_linux_amd64.tar.gz"
-      sha256 "cf6a19c073e6c9f4728c3b42405ed9d9f6cda2dfb9233221468ec9162eccd4e8"
+      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.5/chalet_0.4.5_linux_amd64.tar.gz"
+      sha256 "58f5f6f34064f82e65930e404700142a3b8949b1968593ddc54383f3f2c34532"
       define_method(:install) do
         bin.install "chalet"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.4/chalet_0.4.4_linux_arm64.tar.gz"
-      sha256 "13eb133929b4c2dbadbe6f6a3541f537d3fddce2015ed6508983d55bbc479290"
+      url "https://github.com/chalet-do/chalet-cli/releases/download/v0.4.5/chalet_0.4.5_linux_arm64.tar.gz"
+      sha256 "b8b54f8b3f871b44cf64f91e60923e1438ea42cae32587488b9f31bf08298997"
       define_method(:install) do
         bin.install "chalet"
       end
